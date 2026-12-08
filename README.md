@@ -1,7 +1,7 @@
 # best-osu-cheater
 
-**The code in this repository is intended to support the development of anti-cheat measures for osu!.**
-Please use it offline only. Online use is **prohibited**, and it must not be used to gain pp through unfair means.
+***The code in this repository is intended to support the development of anti-cheat measures for osu!.***  
+*Please use it offline only. Online use is **prohibited**, and it must not be used to gain pp through unfair means.*
 
 Tools for synthesizing osu! replay input streams for osu!lazer playback.
 
